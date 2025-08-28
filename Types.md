@@ -3,10 +3,6 @@
 ## `Property`
 
 ```
-This module provides a custom signal system, similar to Roblox's events/signals, allowing synchronous and asynchronous callbacks, as well as waiting for events.
-
-Key features:
-
 1. **CreateSignal()**  
    - Returns a new Signal object with methods to connect callbacks, fire events, wait for events, and destroy the signal.
    
