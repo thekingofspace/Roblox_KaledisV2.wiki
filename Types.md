@@ -2,10 +2,9 @@
 
 ## `Property`
 
-```
 1. **CreateSignal()**  
    - Returns a new Signal object with methods to connect callbacks, fire events, wait for events, and destroy the signal.
-   
+
    **Methods:**
    - `Connect(callback)` – Adds a synchronous callback. It runs in order when the signal is fired.
    - `ConnectAsync(callback)` – Adds an asynchronous callback. It runs in its own coroutine immediately when the signal is fired.
@@ -23,10 +22,10 @@
    - `WasConnected` – Boolean indicating if any callback is connected.
    - `_Destroyed` – Boolean indicating if the signal has been destroyed.
 
+
 2. **CreateReadOnlySignal(realSignal)**  
    - Returns a read-only wrapper around an existing signal.  
    - Only exposes `Connect`, `ConnectAsync`, and `Wait` methods to prevent firing or destroying the original signal.
-```
 
 ## `Example`
 
